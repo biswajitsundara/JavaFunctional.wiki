@@ -1,6 +1,6 @@
 Java maps are widely used in our coding and using with streams we can reduce the boiler plate code significantly.
 
-## Recap
+## Basics
 * Map is an interface that helps in storing values in form of &lt;key,value&gt; pairs
 * HashMap, TreeMap classes implement the map interface
 * HashMap, TreeMap contain only unique keys.
