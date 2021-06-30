@@ -28,3 +28,17 @@ public interface Consumer&lt;T&gt; {
 
 ## UseCases
 Lets say we want to log something then we can pass the text to the consumer method and that will log into the file. It doesn't have to return anything.
+
+## Example
+<pre>
+public class ConsumerDemo {
+
+    public static void main(String args[]) {
+        Consumer&lt;String&gt; consumer = (text) -&gt;{
+            System.out.println(text);
+        };
+        
+        consumer.accept("Biswajit");
+    }  
+}
+</pre>
