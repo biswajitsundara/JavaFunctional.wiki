@@ -42,3 +42,19 @@ public class ConsumerDemo {
     }  
 }
 </pre>
+
+## Bi Consumer
+This is same as the consumer interface however the only difference is it accepts two arguments instead of one.
+<pre>
+public class BiConsumerDemo {
+
+      public static void main(String[] args) {
+            
+            BiConsumer&lt;Integer,Integer&gt; biconsume = (a,b) -&gt;{
+                  System.out.println(a+b);
+            };
+            
+            biconsume.accept(2, 3);
+      }
+}
+</pre>
