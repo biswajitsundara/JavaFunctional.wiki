@@ -42,3 +42,20 @@ public class PredicateDemo {
     }
 }
 </pre>
+
+## Bi Predicate
+This is same as predicate however the only difference is it accepts two arguments and returns a boolean
+
+<pre>
+public class BiPredicateDemo {
+
+      public static void main(String[] args) {
+
+            BiPredicate<Integer,Integer>  biPredicate = (a,b) -> {
+                  return (a+b)%2 == 0;
+            };
+            
+            System.out.println(biPredicate.test(2,2));
+      }
+}
+</pre>
