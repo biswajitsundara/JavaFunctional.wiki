@@ -66,3 +66,27 @@ public class OldWay {
 </pre>
 
 In this example we don't have a class defined specifically but we do have a class. During run time the `new Greet()` will create a temp class usually `OldWay$Greet.class` and tie the method `hello()`. This is called anonymous class because we don't have a class defined, there's no name.
+
+## Functional Interface
+Java 8 offers this feature called Functional Interface where we can annotate the interface as @FunctionalInterface and then we don't have to create class for method implementation. We can use Lambda expression.
+
+<pre>
+@FunctionalInterface
+public interface Greeting {
+	void hello();
+}
+</pre>
+
+<pre>
+public class FunctionalDemo {
+
+       public static void main(String[] args) {
+              
+              Greeting greet = () -> {
+                     System.out.println("Hello");
+              };
+              
+              greet.hello();
+       }
+}
+</pre>
