@@ -3,6 +3,7 @@ Java optionals help us in writing neat code without using too many null checks.
 * This makes the code easier to read and understand
 * This helps in avoiding null pointer exception
 * Using Optionals instead of null check indicates that not getting the value is an option
+* Optional is a class `public final class Optional<T>`
 
 ## Default value
 In web applications registered users will have usernames but for non registered users the username will be blank/null. Every time we will have to check if the username is null before performing an action. Instead we can assign username as `guest` as a default value if it's null.
