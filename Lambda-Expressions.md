@@ -6,7 +6,12 @@ Lambda expression is the new way to provide method implementation as an expressi
 * We directly implement the body of the function
 * Lambda expressions are really useful to implement functional interfaces.
 
-## Zero parameter
+## Syntax
+
+lambda operator -> body
+
+
+## No parameter
 <pre>
 @FunctionalInterface
 public interface Greeting {
@@ -34,3 +39,47 @@ Greeting greet = () -> {
   };
 </pre>
 
+## With parameters
+The lambda expressions can have single or multiple parameters
+<pre>
+@FunctionalInterface
+public interface Greeting {
+	void hello(String user);
+}
+</pre>
+
+<pre>
+public class LambdaDemo {
+
+     public static void main(String[] args) {
+          
+          Greeting greet = (username) -> System.out.println("Hello " +username);
+          greet.hello("Biswajit");
+          
+     }
+}
+</pre>
+
+## Return type
+
+<pre>
+@FunctionalInterface
+public interface Calc {
+
+	int add(int a, int b);
+}
+</pre>
+
+<pre>
+public class Calculator {
+
+     public static void main(String args[]) {
+          
+          Calc calc = (a,b) ->{
+               return a+b;
+          };
+          
+          System.out.println(calc.add(2, 3));
+     }
+}
+</pre>
