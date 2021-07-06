@@ -97,7 +97,7 @@ public class MethRefUseCase {
 
       public static void main(String[] args) {
             
-        ArrayList<String> fruits = new ArrayList<>();
+        ArrayList&lt;String&gt; fruits = new ArrayList&lt;&gt;();
         fruits.add("Banana");
         fruits.add("Guava");
         fruits.add("Pineapple");
@@ -107,7 +107,7 @@ public class MethRefUseCase {
         System.out.println("Elements in ArrayList are : "+ fruits);
   
 
-        HashMap<String, Integer> res = fruits.stream()
+        HashMap&lt;String, Integer&gt; res = fruits.stream()
                                        .collect(Collectors.toMap(
                                         Function.identity(), String::length,
                                         (e1, e2) -> e1, HashMap::new));
