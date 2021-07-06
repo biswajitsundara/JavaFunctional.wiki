@@ -108,7 +108,7 @@ public class MethRefUseCase {
   
 
         HashMap<String, Integer> res = fruits.stream()
-                                           .collect(Collectors.toMap(
+                                       .collect(Collectors.toMap(
                                         Function.identity(), String::length,
                                         (e1, e2) -> e1, HashMap::new));
   
